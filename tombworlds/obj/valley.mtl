@@ -1,0 +1,27 @@
+# Created with Anim8or 0.98
+# Object "valley":
+
+newmtl valley_material
+Ka 0.529 0.29 0.133
+Kd 0.529 0.29 0.133
+Ks 1 1 1
+Ns 0.0
+
+newmtl mastaba_material
+Ka 0.843 0.647 0.561
+Kd 0.843 0.647 0.561
+Ks 1 1 1
+Ns 0.0
+
+newmtl alien_pyramid_outer
+Ka 0 0 0
+Kd 0 0 0
+Ks 1 1 1
+Ns 0.0
+
+newmtl alien_pyramid_internal
+Ka 0.18 0.18 0.965
+Kd 0.18 0.18 0.965
+Ks 1 1 1
+Ns 0.0
+
